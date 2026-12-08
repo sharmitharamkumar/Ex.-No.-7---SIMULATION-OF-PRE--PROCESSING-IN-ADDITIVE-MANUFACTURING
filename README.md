@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 08/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -45,8 +45,9 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+![image](https://github.com/user-attachments/assets/9720848b-594b-4b31-ad30-748bea097a5b)
 
-## Result: 
-### Thus the simulation on the Preprocessing in additive manufacturing is completed.
+### Name: SHARMITHA R
+### Register Number: 26004703
+
+## Result: Thus the simulation on the Preprocessing in additive manufacturing is completed .
